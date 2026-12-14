@@ -237,6 +237,8 @@
 - add tocFromSelection
 
 ## stylusButtonUndoRedo.qmd
+#### 2026-12-14T22:15:52Z
+- fix: normal-speed double and triple clicks not registering
 #### 2026-10-26T17:54:02Z
 - fix: support for reMarkable OS 3.29
 #### 2026-09-02T17:13:42Z
