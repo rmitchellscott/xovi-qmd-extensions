@@ -90,7 +90,7 @@ stylus-button-eraser:
   version: 2.0.0
 stylus-button-undo-redo:
   file: stylusButtonUndoRedo
-  version: 1.0.0
+  version: 1.0.1
 tags-button-to-menu:
   file: tags-button-to-menu
   version: 1.0.0
