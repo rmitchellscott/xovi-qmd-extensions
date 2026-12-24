@@ -20,6 +20,10 @@ Download the extensions from the folder matching your reMarkable software versio
 
 Copy the `.qmd` files to `/home/root/xovi/exthome/qt-resource-rebuilder/` and restart xovi.
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/qmd-extensions](https://support.scottlabs.io/p/qmd-extensions).
+
 ## Compatibility
 
 <details>
